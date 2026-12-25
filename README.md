@@ -23,7 +23,7 @@ Identify which countries generate the highest revenue and visualize internationa
 ## Visualization (`Share`)
 In the initial chart, the UK’s scale compressed all other countries. Temporarily hiding the UK in the PivotChart made cross-country comparisons readable.
 
-![Top Countries Excluding UK](images/top10_countries_excl_uk.png)
+![Top Countries Excluding UK](top10_countries_excl_uk.png)
 
 ## Recommendations (`Act`)
 - **Protect the core:** Prioritize stock availability, fulfillment SLAs, and retention campaigns in the UK.
